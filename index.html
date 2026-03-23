@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmos Games</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Atmos Games</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="profile.html">Profile</a>
+            <a href="leaderboard.html">Leaderboards</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h1>Welcome to Atmos Games</h1>
+            <p>Discover, Play, and Compete</p>
+        </section>
+
+        <section class="categories">
+            <button class="category-btn active" data-category="all">All Games</button>
+            <button class="category-btn" data-category="puzzle">Puzzle</button>
+            <button class="category-btn" data-category="action">Action</button>
+            <button class="category-btn" data-category="arcade">Arcade</button>
+        </section>
+
+        <section class="games-grid" id="gamesGrid">
+            <!-- Games will be dynamically inserted here -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Atmos Games. Built with ❤️ by Atmos Development Cell.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

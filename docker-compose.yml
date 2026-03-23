@@ -1,0 +1,7 @@
+version: '3'
+services:
+  atmos-games:
+    image: ghcr.io/bonnie-ai-code/atmos-games:master
+    ports:
+      - "8080:80"
+    restart: always
